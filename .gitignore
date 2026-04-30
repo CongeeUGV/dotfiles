@@ -1,0 +1,38 @@
+.DS_Store
+
+# Raw/private staging areas
+.incoming/
+.raw/
+private/
+
+# Shell/history/cache artifacts
+*.history
+*history*
+.zcompdump*
+.zsh_sessions/
+.cache/
+.local/share/
+
+# Secrets and machine credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+known_hosts*
+authorized_keys
+.ssh/
+.gnupg/
+
+# Editor/plugin caches
+lazy-lock.json.bak
+plugin/packer_compiled.lua
+spell/*.add.spl
+
+# Keep terminal background assets local unless explicitly published
+local-macos/config/ghostty/backgrounds/*
+!local-macos/config/ghostty/backgrounds/.gitkeep

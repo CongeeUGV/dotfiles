@@ -1,0 +1,45 @@
+# Fonts
+# font-family = "JetBrains Mono"
+font-family = "JetBrains Maple Mono"
+# font-family = "IBM Plex Mono"
+# font-family = "方正新书宋_GBK"
+# font-family = "方正兰亭黑 Pro Global"
+font-size = 15
+# theme = light:dayfox,dark:nightfox
+theme = nightfox
+
+# command  =  ~/.config/ghostty/tmux.sh
+
+# Term
+term = xterm-256color
+mouse-hide-while-typing = true
+
+# Shell
+shell-integration = none
+cursor-style = block
+cursor-style-blink = false
+
+# Windows
+confirm-close-surface = false
+quit-after-last-window-closed = true
+window-save-state = always
+
+# Quick Term
+keybind = global:alt+space=toggle_quick_terminal
+keybind = super+t=new_tab
+keybind = super+n=new_window
+keybind = super+d=new_split:right
+keybind = super+shift+d=new_split:down
+keybind = super+w=close_surface
+quick-terminal-position = bottom
+quick-terminal-size = 50%
+quick-terminal-screen = mouse
+quick-terminal-autohide = false
+quick-terminal-animation-duration = 0
+background-opacity = 0.96
+background-opacity-cells = true
+background-blur = true
+background-image = /Users/jiangzhou/.config/ghostty/backgrounds/sakurajima-mai-4k-v2.jpg
+background-image-fit = cover
+background-image-position = center
+background-image-opacity = 0.08

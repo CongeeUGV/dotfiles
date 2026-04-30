@@ -1,0 +1,9 @@
+[user]
+	name = UGVly
+	email = 2174273465@qq.com
+[credential "https://github.com"]
+	helper =
+	helper = !/home/jiangzhou/.local/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/home/jiangzhou/.local/bin/gh auth git-credential
